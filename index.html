@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arte en Fomi | Piezas hechas a mano</title>
+  <meta name="description" content="Piezas artesanales en fomi hechas a mano, talleres y cursos en línea.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#inicio" class="logo">Arte en <span>Fomi</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#catalogo" class="nav__link">Catálogo</a>
+        <a href="#talleres" class="nav__link">Talleres</a>
+        <a href="#nosotros" class="nav__link">Nosotros</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero__content reveal">
+        <p class="hero__tag">Hecho a mano · Pieza por pieza</p>
+        <h1 class="hero__title">Arte que se hace<br>con las manos<span class="accent">.</span></h1>
+        <p class="hero__subtitle">Piezas únicas en fomi y talleres para que aprendas a crear las tuyas, desde donde estés.</p>
+        <div class="hero__actions">
+          <a href="#catalogo" class="btn btn--primary">Ver catálogo</a>
+          <a href="#" class="btn btn--ghost" id="heroWhatsapp">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+      <div class="section__head reveal">
+        <p class="section__tag">Catálogo</p>
+        <h2 class="section__title">Piezas disponibles</h2>
+      </div>
+
+      <div class="grid grid--catalogo">
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://placehold.co/600x600/E0A458/3D2B1F?text=Pieza+1" alt="Pieza artesanal en fomi" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nombre de la pieza</h3>
+            <p class="card__price">$ 00.000</p>
+            <button class="btn btn--small btn--primary card__cta">Pedir por WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://placehold.co/600x600/C76B4A/FBF3EA?text=Pieza+2" alt="Pieza artesanal en fomi" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nombre de la pieza</h3>
+            <p class="card__price">$ 00.000</p>
+            <button class="btn btn--small btn--primary card__cta">Pedir por WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://placehold.co/600x600/8A9A5B/FBF3EA?text=Pieza+3" alt="Pieza artesanal en fomi" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nombre de la pieza</h3>
+            <p class="card__price">$ 00.000</p>
+            <button class="btn btn--small btn--primary card__cta">Pedir por WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://placehold.co/600x600/3D2B1F/FBF3EA?text=Pieza+4" alt="Pieza artesanal en fomi" loading="lazy">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Nombre de la pieza</h3>
+            <p class="card__price">$ 00.000</p>
+            <button class="btn btn--small btn--primary card__cta">Pedir por WhatsApp</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="talleres" id="talleres">
+      <div class="section__head reveal">
+        <p class="section__tag">Aprende</p>
+        <h2 class="section__title">Talleres y cursos</h2>
+      </div>
+
+      <div class="grid grid--talleres">
+
+        <article class="taller reveal">
+          <div class="taller__media">
+            <img src="https://placehold.co/700x500/E0A458/3D2B1F?text=Taller+1" alt="Taller de fomi" loading="lazy">
+          </div>
+          <div class="taller__body">
+            <h3 class="taller__title">Nombre del taller</h3>
+            <p class="taller__desc">Breve descripción de lo que se aprende en este taller y para quién está pensado.</p>
+            <button class="btn btn--small btn--ghost taller__cta">Quiero inscribirme</button>
+          </div>
+        </article>
+
+        <article class="taller reveal">
+          <div class="taller__media">
+            <img src="https://placehold.co/700x500/C76B4A/FBF3EA?text=Taller+2" alt="Taller de fomi" loading="lazy">
+          </div>
+          <div class="taller__body">
+            <h3 class="taller__title">Nombre del taller</h3>
+            <p class="taller__desc">Breve descripción de lo que se aprende en este taller y para quién está pensado.</p>
+            <button class="btn btn--small btn--ghost taller__cta">Quiero inscribirme</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="nosotros" id="nosotros">
+      <div class="nosotros__media reveal">
+        <img src="https://placehold.co/800x900/3D2B1F/FBF3EA?text=Foto+real" alt="Artesana trabajando" loading="lazy">
+      </div>
+      <div class="nosotros__content reveal">
+        <p class="section__tag">Nuestra historia</p>
+        <h2 class="section__title">Detrás de cada pieza</h2>
+        <p class="nosotros__text">Aquí va la historia real: cuántos años lleva, cómo empezó, qué la hace diferente. Esto se reemplaza con su propia voz, tomada de lo que cuenta en sus lives.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="footer__inner">
+      <p class="logo logo--footer">Arte en <span>Fomi</span></p>
+      <p class="footer__text">Hecho a mano, pieza por pieza.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> Arte en Fomi</p>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-float" id="whatsappFloat" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path d="M17.6 6.32A8.86 8.86 0 0 0 3.1 16.78L2 21l4.34-1.1A8.86 8.86 0 0 0 17.6 6.32ZM12 19.5a7.4 7.4 0 0 1-3.78-1.04l-.27-.16-2.8.73.75-2.73-.18-.28A7.43 7.43 0 1 1 19.4 12 7.4 7.4 0 0 1 12 19.5Zm4.07-5.56c-.22-.11-1.3-.64-1.5-.71-.2-.07-.35-.11-.5.11-.15.22-.57.71-.7.86-.13.15-.26.16-.48.05a6.05 6.05 0 0 1-1.78-1.1 6.7 6.7 0 0 1-1.23-1.53c-.13-.22 0-.34.13-.46.13-.11.3-.3.45-.45.15-.15.2-.26.3-.43.1-.17.05-.32-.02-.45-.07-.13-.6-1.45-.82-1.98-.18-.43-.36-.37-.5-.38h-.43a.83.83 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.85c0 1.09.79 2.14 1.27 2.66.6.66 1.31 1.27 2.4 1.85a8.7 8.7 0 0 0 2.4.78c.6.07 1.14.04 1.56-.06.45-.11 1.4-.57 1.6-1.13.2-.55.2-1.02.14-1.13-.06-.1-.2-.16-.42-.27Z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
